@@ -9,7 +9,35 @@
 <title>About &amp; Expertise | Data, Analytics &amp; AI — Professional Portfolio</title>
 <link href="assets/css/style.css" rel="stylesheet"/>
 <script defer="" src="assets/js/main.js"></script>
-<link rel="icon" type="image/png" sizes="64x64" href="assets/images/favicon.png"/>
+<link href="assets/images/favicon.png" rel="icon" sizes="64x64" type="image/png"/>
+<style>
+/* About-page credentials: reuse the existing portfolio design tokens. */
+.credential-intro { max-width: 80ch; margin-bottom: 24px; }
+.credential-degree, .credential-card { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; min-width: 0; }
+.credential-degree { border-left: 4px solid var(--teal); }
+.credential-type { color: var(--teal); font-size: .75rem; font-weight: 700; margin-bottom: 8px; }
+.credential-degree h3, .credential-card h3 { margin-bottom: 7px; }
+.credential-degree h3 { font-size: 1.35rem; }
+.credential-meta { color: #536376; font-size: .89rem; font-weight: 500; margin-bottom: 12px; }
+.credential-subheading { margin-top: 28px; }
+.credential-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 18px; }
+.credential-card > p:not(.credential-type):not(.credential-meta), .credential-degree > p:last-of-type { font-size: .95rem; }
+.credential-proof { border-top: 1px solid var(--line); padding-top: 12px; margin-top: 14px; }
+.credential-proof summary { color: var(--teal); font-weight: 600; font-size: .9rem; cursor: pointer; }
+.credential-image-link { display: block; margin-top: 12px; font-size: .86rem; }
+.credential-image-link img { max-height: 320px; width: 100%; object-fit: contain; border: 1px solid var(--line); border-radius: 6px; margin-bottom: 8px; }
+.credential-placeholder { background: var(--surface); padding: 14px; border: 1px dashed #a5b5c3; border-radius: 6px; margin-top: 10px; font-size: .85rem; overflow-wrap: anywhere; }
+.credential-placeholder code { font-family: inherit; }
+.credential-more { margin-top: 22px; }
+@media(max-width:740px){ .credential-grid { grid-template-columns: 1fr; } .credential-degree,.credential-card { padding: 20px; } }
+
+/* Digital credential links and optional external badge previews. */
+.credential-digital-link { margin: 14px 0 0; font-size: .9rem; }
+.digital-badge { margin-top: 14px; }
+.digital-badge summary { cursor: pointer; color: var(--teal); font-weight: 600; font-size: .9rem; }
+.badge-frame-host iframe { display: block; width: 150px; max-width: 100%; height: 270px; border: 0; margin: 14px auto 0; }
+.credential-proof[hidden], .credential-proof [hidden] { display: none !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to Content</a>
@@ -19,7 +47,60 @@
 <nav aria-label="Main navigation" id="site-nav"><a href="index.html">Home</a><a aria-current="page" href="about.html">About &amp; Expertise</a><a href="portfolio.html">Projects</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <main id="main" tabindex="-1">
-<section class="page-hero"><div class="container"><p class="eyebrow">Professional Profile</p><h1>About &amp; Expertise</h1><p>Connecting organizational priorities with data and AI strategy, business decision intelligence and practical technology delivery.</p></div></section><section class="section container split"><div><p class="eyebrow">Professional Approach</p><h2>Business Strategy Meets Technical Execution</h2><p class="lead">I approach data and AI as business capabilities, not simply technology investments. My focus is on identifying high-value problems, clarifying the decisions a solution should support and connecting organizational priorities with a practical path to implementation.</p><p>My expertise spans predictive analytics, intelligent automation, generative AI, agentic AI and cloud architecture. Hands-on experience across data preparation, model evaluation and application development informs the way I assess technical feasibility, dependencies and delivery trade-offs.</p><p>I emphasize disciplined prioritization, measurable success criteria, responsible AI and stakeholder enablement. Before expanding an initiative, I consider evidence of effectiveness, implementation risk, operating cost and the ability of business users to act on its outputs.</p></div><aside class="info-panel"><h3>Selected Project Portfolio</h3><p>This collection of independently developed applications illustrates my approach to business problem-solving, analytical evaluation, solution architecture and implementation. The case studies connect specific business needs with technical decisions, available evidence and considerations for broader organizational adoption.</p><a class="text-link" href="portfolio.html">Explore Project Work →</a></aside></section><section class="section muted"><div class="container"><h2>Core Areas of Expertise</h2><div class="expert-grid"><article class="expert-card"><span class="section-number">01</span><h3>Data Strategy &amp; Leadership</h3><p>Align data and AI initiatives with business priorities, identify high-value opportunities, define measurable success criteria and evaluate technology investments against stakeholder needs, risk and feasibility.</p></article><article class="expert-card"><span class="section-number">02</span><h3>Advanced Analytics &amp; Machine Learning</h3><p>Develop and compare analytical approaches for forecasting, classification, pricing, segmentation and recommendation. Use appropriate evaluation to assess where models are useful and where more evidence is needed.</p></article><article class="expert-card"><span class="section-number">03</span><h3>Generative &amp; Agentic AI</h3><p>Evaluate opportunities for generative and agentic AI, design knowledge-grounded assistants and multi-step decision-support workflows, and consider governance, escalation, uncertainty and human oversight.</p></article><article class="expert-card"><span class="section-number">04</span><h3>Cloud &amp; Solution Architecture</h3><p>Connect analytical innovation with modular architecture, deployment planning and lifecycle considerations. Balance maintainability, portability and operating costs; the AML project provides evidence through a completed Azure release-candidate deployment.</p></article></div></div></section><section aria-labelledby="usable-solutions" class="section container"><div class="split"><div><p class="eyebrow">Solution Delivery</p><h2 id="usable-solutions">Designing Solutions People Can Use</h2><p>I consider the user interface part of analytical delivery. An accurate model or a sophisticated AI workflow has limited practical value if its intended users cannot understand the results or act on them.</p><p>My application design work includes interactive dashboards, filtering and exploration, model-comparison views, conversational interfaces and evidence-oriented investigation workflows. This portfolio website also demonstrates my approach to responsive web design, consistent typography, clear navigation and structured communication of complex projects.</p><p>These design capabilities complement my data and AI expertise by making complex solutions easier to navigate, understand and use.</p></div><aside class="info-panel"><h3>Examples of User-Facing Design</h3><p><a class="text-link" href="projects/11-aml-risk-engine.html">AML Risk Intelligence</a> — executive dashboards and investigation views.</p><p><a class="text-link" href="projects/07-sales-forecasting.html">Sales Forecasting</a> — model comparisons and planning controls.</p><p><a class="text-link" href="projects/09-helphero-chatbot.html">HelpHero AI Chatbot</a> — conversational workflows and evidence views.</p></aside></div></section><section class="section container"><div class="cta-panel"><div><h2>Connecting Expertise with Organizational Priorities</h2><p>I welcome conversations about strategic data and AI initiatives, organizational transformation, professional leadership opportunities and the technology challenges shaping business performance.</p></div><a class="button primary" href="contact.html">Get in Touch</a></div></section></main>
+<section class="page-hero"><div class="container"><p class="eyebrow">Professional Profile</p><h1>About &amp; Expertise</h1><p>Connecting organizational priorities with data and AI strategy, business decision intelligence and practical technology delivery.</p></div></section><section class="section container split"><div><p class="eyebrow">Professional Approach</p><h2>Business Strategy Meets Technical Execution</h2><p class="lead">I approach data and AI as business capabilities, not simply technology investments. My focus is on identifying high-value problems, clarifying the decisions a solution should support and connecting organizational priorities with a practical path to implementation.</p><p>My expertise spans predictive analytics, intelligent automation, generative AI, agentic AI and cloud architecture. Hands-on experience across data preparation, model evaluation and application development informs the way I assess technical feasibility, dependencies and delivery trade-offs.</p><p>I emphasize disciplined prioritization, measurable success criteria, responsible AI and stakeholder enablement. Before expanding an initiative, I consider evidence of effectiveness, implementation risk, operating cost and the ability of business users to act on its outputs.</p></div><aside class="info-panel"><h3>Selected Project Portfolio</h3><p>This collection of independently developed applications illustrates my approach to business problem-solving, analytical evaluation, solution architecture and implementation. The case studies connect specific business needs with technical decisions, available evidence and considerations for broader organizational adoption.</p><a class="text-link" href="portfolio.html">Explore Project Work →</a></aside></section><section class="section muted"><div class="container"><h2>Core Areas of Expertise</h2><div class="expert-grid"><article class="expert-card"><span class="section-number">01</span><h3>Data Strategy &amp; Leadership</h3><p>Align data and AI initiatives with business priorities, identify high-value opportunities, define measurable success criteria and evaluate technology investments against stakeholder needs, risk and feasibility.</p></article><article class="expert-card"><span class="section-number">02</span><h3>Advanced Analytics &amp; Machine Learning</h3><p>Develop and compare analytical approaches for forecasting, classification, pricing, segmentation and recommendation. Use appropriate evaluation to assess where models are useful and where more evidence is needed.</p></article><article class="expert-card"><span class="section-number">03</span><h3>Generative &amp; Agentic AI</h3><p>Evaluate opportunities for generative and agentic AI, design knowledge-grounded assistants and multi-step decision-support workflows, and consider governance, escalation, uncertainty and human oversight.</p></article><article class="expert-card"><span class="section-number">04</span><h3>Cloud &amp; Solution Architecture</h3><p>Connect analytical innovation with modular architecture, deployment planning and lifecycle considerations. Balance maintainability, portability and operating costs; the AML project provides evidence through a completed Azure release-candidate deployment.</p></article></div></div></section><section aria-labelledby="usable-solutions" class="section container"><div class="split"><div><p class="eyebrow">Solution Delivery</p><h2 id="usable-solutions">Designing Solutions People Can Use</h2><p>I consider the user interface part of analytical delivery. An accurate model or a sophisticated AI workflow has limited practical value if its intended users cannot understand the results or act on them.</p><p>My application design work includes interactive dashboards, filtering and exploration, model-comparison views, conversational interfaces and evidence-oriented investigation workflows. This portfolio website also demonstrates my approach to responsive web design, consistent typography, clear navigation and structured communication of complex projects.</p><p>These design capabilities complement my data and AI expertise by making complex solutions easier to navigate, understand and use.</p></div><aside class="info-panel"><h3>Examples of User-Facing Design</h3><p><a class="text-link" href="projects/11-aml-risk-engine.html">AML Risk Intelligence</a> — executive dashboards and investigation views.</p><p><a class="text-link" href="projects/07-sales-forecasting.html">Sales Forecasting</a> — model comparisons and planning controls.</p><p><a class="text-link" href="projects/09-helphero-chatbot.html">HelpHero AI Chatbot</a> — conversational workflows and evidence views.</p></aside></div></section><section aria-labelledby="credentials-title" class="section muted" id="credentials"><div class="container">
+<p class="eyebrow">Education &amp; Continuous Learning</p>
+<h2 id="credentials-title">Education &amp; Professional Credentials</h2>
+<p class="credential-intro">An academic foundation in industrial engineering, complemented by professional development in data science, AI and financial services, supports my approach to analytical problem-solving and technology delivery.</p>
+<article class="credential-degree"><p class="credential-type">Graduate Education</p><h3>Master of Engineering in Industrial Engineering</h3><p class="credential-meta">Toronto Metropolitan University · 2016</p><p>Systems thinking, quantitative analysis and optimization provide a foundation for evaluating complex business processes, operational trade-offs and decision-support solutions.</p></article>
+<h3 class="credential-subheading">Certifications &amp; Professional Development</h3>
+<div class="credential-grid"><article class="credential-card"><p class="credential-type">Professional Credential</p><h3>Data Science Certificate</h3><p class="credential-meta">University of Toronto · 2020</p><p>Machine learning and applied data science for analytical problem-solving.</p><details class="credential-proof" data-credential-proof="" hidden="">
+<summary>View Credential</summary>
+<div class="credential-placeholder" data-placeholder="" hidden="">Credential Image — add <code>data-science-certificate.png</code> (or .jpg / .jpeg) to the credentials image folder.</div>
+<a class="credential-image-link" hidden="" href="assets/images/credentials/data-science-certificate.png" rel="noopener" target="_blank"><img alt="Data Science Certificate credential" data-credential-src="assets/images/credentials/data-science-certificate.png"/><span>Open Full-Size Image</span></a>
+</details></article>
+<article class="credential-card"><p class="credential-type">Professional Development</p><h3>5-Day AI Agents Intensive Course with Google</h3><p class="credential-meta">Google &amp; Kaggle · 2025</p><p>Professional development in AI agents and agentic application design.</p><p class="credential-digital-link"><a class="text-link" href="https://www.kaggle.com/certification/badges/aasyfa/105" rel="noopener noreferrer" target="_blank">View Digital Credential on Kaggle ↗</a></p></article>
+<article class="credential-card"><p class="credential-type">Professional Course</p><h3>Canadian Securities Course (CSC®)</h3><p class="credential-meta">Canadian Securities Institute (CSI) · April 2021</p><p>Financial services, Canadian capital markets, investment products, portfolio concepts, risk and regulatory awareness — supporting business and financial risk analysis.</p><details class="digital-badge" data-badge-title="Canadian Securities Course (CSC®)" data-badge-url="https://www.credly.com/embedded_badge/b3e6d3ad-1086-4391-bfb9-58fb75fac651"><summary>Display Digital Badge</summary><div class="badge-frame-host"></div></details><p class="credential-digital-link"><a class="text-link" href="https://www.credly.com/badges/b3e6d3ad-1086-4391-bfb9-58fb75fac651" rel="noopener noreferrer" target="_blank">View Credential on Credly ↗</a></p></article>
+<article class="credential-card"><p class="credential-type">Professional Credential</p><h3>Microsoft Office Specialist: Microsoft Excel Expert (Office 2019)</h3><p class="credential-meta">Microsoft</p><p>Advanced spreadsheet analysis, business reporting and decision support.</p><details class="digital-badge" data-badge-title="Microsoft Office Specialist: Microsoft Excel Expert (Office 2019)" data-badge-url="https://www.credly.com/embedded_badge/4fbeb500-106c-41c8-b511-9197dc68344b"><summary>Display Digital Badge</summary><div class="badge-frame-host"></div></details><p class="credential-digital-link"><a class="text-link" href="https://www.credly.com/badges/4fbeb500-106c-41c8-b511-9197dc68344b/linked_in_profile" rel="noopener noreferrer" target="_blank">View Credential on Credly ↗</a></p></article></div>
+<p class="credential-more"><a class="text-link" href="https://www.linkedin.com/in/aasyfa" rel="noopener noreferrer" target="_blank">View My LinkedIn Profile →</a></p>
+</div></section>
+<section class="section container"><div class="cta-panel"><div><h2>Connecting Expertise with Organizational Priorities</h2><p>I welcome conversations about strategic data and AI initiatives, organizational transformation, professional leadership opportunities and the technology challenges shaping business performance.</p></div><a class="button primary" href="contact.html">Get in Touch</a></div></section></main>
 <footer class="site-footer"><div class="container footer-layout"><div><strong>Data, Analytics &amp; AI</strong><p>Professional Portfolio · Strategy, Solutions &amp; Delivery</p></div><nav aria-label="Footer navigation"><a href="portfolio.html">Explore Projects</a><a href="contact.html">Get in Touch</a></nav></div></footer>
+<script>
+/* Optional local certificate images. No missing-image placeholders on the public site. */
+(() => {
+  const localPreview = location.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(location.hostname);
+  document.querySelectorAll('[data-credential-proof]').forEach(proof => {
+    const image = proof.querySelector('[data-credential-src]');
+    const link = proof.querySelector('.credential-image-link');
+    const placeholder = proof.querySelector('[data-placeholder]');
+    const base = image.dataset.credentialSrc.replace(/\.png$/i, '');
+    const paths = ['.png','.jpg','.jpeg'].map(ext => base + ext);
+    let attempt = 0;
+    const missing = () => { link.hidden = true; proof.hidden = !localPreview; placeholder.hidden = !localPreview; };
+    image.addEventListener('load', () => {
+      link.href = paths[attempt]; proof.hidden = false; link.hidden = false; placeholder.hidden = true;
+    });
+    image.addEventListener('error', () => {
+      attempt += 1;
+      if (attempt < paths.length) image.src = paths[attempt]; else missing();
+    });
+    missing();
+    image.src = paths[attempt];
+  });
+  /* Only connect to Credly when a visitor chooses to display an embedded badge. */
+  document.querySelectorAll('[data-badge-url]').forEach(details => {
+    details.addEventListener('toggle', () => {
+      const host = details.querySelector('.badge-frame-host');
+      if (!details.open || host.querySelector('iframe')) return;
+      const frame = document.createElement('iframe');
+      frame.src = details.dataset.badgeUrl;
+      frame.title = `${details.dataset.badgeTitle} — Credly Digital Badge`;
+      frame.referrerPolicy = 'no-referrer';
+      frame.loading = 'lazy';
+      host.appendChild(frame);
+    });
+  });
+})();
+</script>
 </body>
 </html>
