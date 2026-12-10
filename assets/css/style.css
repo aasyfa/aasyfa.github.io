@@ -173,3 +173,30 @@ button, input, select, textarea, summary { font-family: inherit; }
 .architecture-scroll img { min-width: 650px; height: auto; }
 .screenshot-link { display: block; }
 .screenshot-link:hover img { border-color: var(--teal); }
+
+/* Individual Project Banners: desktop right alignment and mobile stacking. */
+.case-hero .case-hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  gap: clamp(24px, 3vw, 48px);
+  align-items: center;
+}
+.case-hero-copy { min-width: 0; }
+.case-hero-copy h1 { max-width: none; font-size: clamp(2.1rem, 3.6vw, 3.5rem); overflow-wrap: break-word; }
+.case-hero-banner {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  aspect-ratio: 1010 / 678;
+  object-fit: cover;
+  justify-self: end;
+  border-radius: 12px;
+  border: 1px solid #ffffff24;
+}
+/* Keep each replacement SVG's intrinsic aspect ratio. Wide diagrams scroll on small screens. */
+.architecture-scroll img { max-width: none; width: 100%; height: auto; }
+@media (max-width: 820px) {
+  .case-hero .case-hero-layout { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .case-hero-banner { justify-self: start; }
+}
