@@ -47,18 +47,3 @@
   }
   buttons.forEach(button => button.addEventListener('click', () => applyFilter(button)));
 })();
-
-/* Optional screenshots: reveal only when the actual file loads. */
-(() => {
-  document.querySelectorAll('[data-screenshot]').forEach(figure => {
-    const image = figure.querySelector('img');
-    const placeholder = figure.querySelector('[data-placeholder]');
-    if (!image || !placeholder) return;
-    const show = () => { image.hidden = false; placeholder.hidden = true; };
-    const hide = () => { image.hidden = true; placeholder.hidden = false; };
-    image.addEventListener('load', show);
-    image.addEventListener('error', hide);
-    image.src = image.dataset.src;
-    if (image.complete && image.naturalWidth > 0) show();
-  });
-})();

@@ -68,9 +68,9 @@ p:last-child { margin-bottom: 0; }
 .project-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; }
 .featured-grid { grid-template-columns: repeat(4,minmax(0,1fr)); gap: 18px; }
 .project-card { display: flex; flex-direction: column; min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: white; box-shadow: 0 4px 12px #101e3008; }
-.project-art { background: radial-gradient(ellipse at 70% 10%, #f6fafb, #dcebed); color: var(--teal); aspect-ratio: 300 / 165; display: grid; place-items: center; border-bottom: 1px solid var(--line); }
+.project-art { background: radial-gradient(ellipse at 70% 10%, #f6fafb, #dcebed); color: var(--teal); aspect-ratio: 506 / 250; display: grid; place-items: center; overflow: hidden; border-bottom: 1px solid var(--line); }
 .project-art svg { width: 83%; height: auto; }
-.project-art img { width: 100%; height: 100%; object-fit: contain; }
+.project-art img { width: 100%; height: 100%; object-fit: cover; }
 .project-body { padding: 18px; flex: 1; display: flex; flex-direction: column; }
 .project-meta { display: flex; justify-content: space-between; align-items: start; gap: 7px; color: var(--teal); font-size: .72rem; font-weight: 700; line-height: 1.4; margin-bottom: 12px; }
 .project-meta span:last-child { color: #64748b; }
@@ -160,8 +160,6 @@ button, input, select, textarea, summary { font-family: inherit; }
 .case-section { scroll-margin-top:20px; }
 .case-gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
 .case-gallery .case-figure { margin:0; min-width:0; }
-.screenshot-placeholder { display:grid; place-content:center; text-align:center; gap:8px; aspect-ratio:16/9; padding:16px; border:1px dashed #a5b5c3; border-radius:8px; background:var(--surface); color:var(--ink); }
-.screenshot-placeholder small { color:#536376; }
 .case-evaluation { border:1px solid var(--line); border-radius:8px; padding:18px; margin:20px 0; }
 .case-evaluation summary { cursor:pointer; color:var(--teal); font-weight:700; }
 .case-evaluation[open] summary { margin-bottom:16px; }
@@ -169,3 +167,9 @@ button, input, select, textarea, summary { font-family: inherit; }
 .case-link { color:var(--teal); font-weight:700; }
 @media(max-width:740px){.case-metrics{grid-template-columns:repeat(2,minmax(0,1fr));}.case-gallery{grid-template-columns:1fr;}}
 @media(max-width:360px){.case-metrics{grid-template-columns:1fr;}}
+
+/* High-level public architecture and direct screenshot evidence. */
+.architecture-scroll { overflow-x: auto; border-radius: 8px; }
+.architecture-scroll img { min-width: 650px; height: auto; }
+.screenshot-link { display: block; }
+.screenshot-link:hover img { border-color: var(--teal); }
