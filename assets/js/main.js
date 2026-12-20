@@ -47,3 +47,13 @@
   }
   buttons.forEach(button => button.addEventListener('click', () => applyFilter(button)));
 })();
+
+/* Shared portfolio search: automatically enabled wherever main.js is loaded. */
+(() => {
+  const source = document.currentScript && document.currentScript.src;
+  if (!source || !document.querySelector('.site-header .nav-wrap')) return;
+  const script = document.createElement('script');
+  script.src = new URL('search.js', source).href;
+  script.async = true;
+  document.head.appendChild(script);
+})();
